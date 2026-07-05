@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Uranium",
+    "slug": "uranium",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "uranium",
+    "plugins": [
+      [
+        "expo-sensors",
+        {
+        "motionPermission": "Allow Uranium to support workout activity tracking."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Uranium to scan food barcodes."
+        }
+      ]
+    ],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.uranium.app",
+      "infoPlist": {
+        "NSMotionUsageDescription": "Uranium uses motion activity to support workout tracking."
+      }
+    },
+    "android": {
+      "package": "com.uranium.app",
+      "permissions": [
+        "CAMERA",
+        "ACTIVITY_RECOGNITION"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#050605"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "local-uranium-health"
+      }
+    }
+  }
+}
